@@ -1,4 +1,3 @@
-# Chapter 1: Professionalism 
 * Being a professional means taking full responsibility for one's actions.
 > "What would happen if you allowed a bug to slip through a module, and it cost your company $10,000?". The non-professional would shrug his shoulders, say 'stuff happens', and start writing the next module. The professional would write the company a check for $10,000!"
 * _[real disaster story about field-failure of a routine each test of which took hours]_
